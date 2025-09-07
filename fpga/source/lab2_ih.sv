@@ -14,12 +14,13 @@ module lab2_ih(
             output logic anodeOne, anodeTwo);
 			
 		//logic tenth_hz, int_osc;
-		logic int_osc;
+		logic int_osc, hf_clk;
         logic [3:0] s;
         logic [4:0] sum;	
 		
 		HSOSC #(.CLKHF_DIV(2'b00))
-			hf_osc (.CLKHFPU(1'b1), .CLKHFEN(1'b1), .CLKHF(int_osc));
+			hf_osc (.CLKHFPU(1'b1), .CLKHFEN(1'b1), .CLKHF(hf_clk));
+        clock_div(.hf_clk(hf_clk), .int_osc(int_osc));
         adder ADDER (.sw1(sw1), .sw2(sw2), .sum(led));
 		segments SEGMENTS (.digit(s), .segs(segs));
 		anodeselect ANODESELECT (.int_osc(int_osc), .reset(reset), .sw1(sw1), .sw2(sw2), .s(s), .anodeOne(anodeOne), .anodeTwo(anodeTwo));
