@@ -4,7 +4,7 @@ module tb_adder();
 	logic clk, reset;
 	logic [3:0] a, b;
 	logic [4:0] sum, sumexpected;
-	logic [9:0] errors, testnumber;
+	logic [9:0] errors, vectornumber;
 
 	localparam int in_width = 4;
 	localparam int out_width = 5;
@@ -17,12 +17,7 @@ module tb_adder();
 		end
 
 	initial begin
-		a = '0;
-		b = '0;
-		errors = '0;
-		testnumber = '0;
-		reset=1; #22;
-		reset=0;
+		a = '0; b = '0; errors = '0; vectornumber = '0; reset=1; #22; reset=0;
 	end
 	
 	adder dut(.sw1(a), .sw2(b), .sum(sum));
@@ -31,7 +26,7 @@ module tb_adder();
 		if (reset) begin
 			a <= '0;
 			b <= '0;
-			testnumber <= '0;
+			vectornumber <= '0;
 		end else begin
 		if (b == 15) begin
 			b <= '0;
@@ -51,13 +46,13 @@ module tb_adder();
 	end
 
 	always @(negedge clk) begin
-			testnumber <= testnumber + 1;
+			vectornumber <= vectornumber + 1;
 			if (~reset && ~(sum == sumexpected)) begin
 				errors <= errors + 1;
 			end
 			if (~reset && a == 15 && b == 15) begin
-			$display("%0d combinations checked. With %0d errors.", testnumber, errors);
-			$finish;
+			$display("%0d combinations checked. With %0d errors.", vectornumber, errors);
+			$stop;
     		end
 	end
 
