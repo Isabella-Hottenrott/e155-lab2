@@ -1,8 +1,8 @@
 // Isabella Hottenrott
-// lab2_ih.sv
+// adder.sv
 // ihottenrott@g.hmc.edu
-// 5/9/2025
-// Top level module for E155 Lab 2
+// 9/9/2025
+// Adder module for E155 Lab 2
 
 
 module adder(

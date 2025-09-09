@@ -1,8 +1,8 @@
 // Isabella Hottenrott
 // anodeselect.sv
 // ihottenrott@g.hmc.edu
-// 5/9/2025
-// Top level module for E155 Lab 2
+// 9/9/2025
+// Anode and switch selecting modules for E155 Lab 2
 
 
 module anodeselect(

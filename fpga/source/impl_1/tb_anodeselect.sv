@@ -1,8 +1,8 @@
 // Isabella Hottenrott
-// anodeselect.sv
+// tb_anodeselect.sv
 // ihottenrott@g.hmc.edu
-// 5/9/2025
-// Top level module for E155 Lab 2
+// 9/9/2025
+// Testbench for the Anodeselect module for E155 Lab 2
 
 
 module tb_anodeselect();

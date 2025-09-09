@@ -1,3 +1,8 @@
+// Isabella Hottenrott
+// tb_adder.sv
+// ihottenrott@g.hmc.edu
+// 9/9/2025
+// Testbench for the Adder module for E155 Lab 2
 
 module tb_adder();
 
