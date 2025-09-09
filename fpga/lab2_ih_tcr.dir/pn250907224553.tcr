@@ -1,0 +1,12 @@
+#Start recording tcl command: 9/7/2025 21:40:49
+#Project Location: C:/Users/ihottenrott/lab2_ih; Project name: lab2_ih
+prj_open "C:/Users/ihottenrott/lab2_ih/lab2_ih.rdf"
+prj_run Export -impl impl_1
+prj_run Export -impl impl_1
+prj_run PAR -impl impl_1
+prj_run PAR -impl impl_1
+prj_run Export -impl impl_1
+prj_run Export -impl impl_1
+prj_run Export -impl impl_1
+prj_run Export -impl impl_1
+#Stop recording: 9/7/2025 22:45:53

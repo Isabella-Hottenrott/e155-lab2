@@ -1,0 +1,46 @@
+---------------------------------------------------
+Report for cell lab2_ih
+   Instance path: lab2_ih
+                     Cell usage:
+                                  cell	      count    Res Usage(%)
+                                  LUT4	         51        100.0
+                               LUTGATE	         31        100.0
+                                LUTCCU	         20        100.0
+                                 IOBUF	         25        100.0
+                                PFUREG	         20        100.0
+SUB MODULES
+                                  cell	      count    LUT4 Usage(%)
+                                 adder	          1        13.7
+                           anodeselect	          1         9.8
+                             clock_div	          1        58.8
+                              segments	          1        13.7
+---------------------------------------------------
+Report for cell adder
+   Instance path: lab2_ih/ADDER
+                     Cell usage:
+                                  cell	      count    Res Usage(%)
+                                  LUT4	          7        13.7
+                               LUTGATE	          7        22.6
+---------------------------------------------------
+Report for cell anodeselect
+   Instance path: lab2_ih/ANODESELECT
+                     Cell usage:
+                                  cell	      count    Res Usage(%)
+                                  LUT4	          5         9.8
+                               LUTGATE	          5        16.1
+---------------------------------------------------
+Report for cell segments
+   Instance path: lab2_ih/SEGMENTS
+                     Cell usage:
+                                  cell	      count    Res Usage(%)
+                                  LUT4	          7        13.7
+                               LUTGATE	          7        22.6
+---------------------------------------------------
+Report for cell clock_div
+   Instance path: lab2_ih/CLOCK_DIV
+                     Cell usage:
+                                  cell	      count    Res Usage(%)
+                                  LUT4	         30        58.8
+                               LUTGATE	         10        32.3
+                                LUTCCU	         20        100.0
+                                PFUREG	         20        100.0

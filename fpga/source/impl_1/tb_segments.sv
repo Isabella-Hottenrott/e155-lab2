@@ -33,7 +33,7 @@ module tb_segments();
 			vectornum=5'd14; digit=4'b1101; sexpected=7'b100_0010; #10;
 			vectornum=5'd15; digit=4'b1110; sexpected=7'b011_0000; #10;
 			vectornum=5'd16; digit=4'b1111; sexpected=7'b011_1000; #10;
-			
+			$display("completed with %d errors", errors);
 			$stop;
 		end
 		
