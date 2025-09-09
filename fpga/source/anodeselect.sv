@@ -14,8 +14,8 @@ module anodeselect(
 
 
         assign s = int_osc ? sw1 : sw2;
-        assign anodeOne = int_osc;
-        assign anodeTwo = ~int_osc;
+        assign anodeOne = ~int_osc;
+        assign anodeTwo = int_osc;
 
 		
 endmodule

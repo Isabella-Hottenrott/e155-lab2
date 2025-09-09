@@ -17,7 +17,7 @@ module tb_adder();
 		end
 
 	initial begin
-		a = '0; b = '0; errors = '0; vectornum = '0; reset=1; #22; reset=0;
+		a = '0; b = '0; errors = '0; vectornumber = '0; reset=1; #22; reset=0;
 	end
 	
 	adder dut(.sw1(a), .sw2(b), .sum(sum));
@@ -52,7 +52,7 @@ module tb_adder();
 			end
 			if (~reset && a == 15 && b == 15) begin
 			$display("%0d combinations checked. With %0d errors.", vectornumber, errors);
-			$finish;
+			$stop;
     		end
 	end
 

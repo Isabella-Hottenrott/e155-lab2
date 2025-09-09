@@ -11,7 +11,7 @@ module clock_div(input logic hf_clk,
 	 
 	  
 	   always_ff @(posedge hf_clk) begin
-        if (counter == 19'd9_999_999) begin
+        if (counter == 19'd400_000) begin
             counter <= 19'd0;
             int_osc <= ~int_osc; 
         end else begin
